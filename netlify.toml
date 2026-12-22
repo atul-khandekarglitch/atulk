@@ -1,0 +1,10 @@
+[build]
+  publish = "public"
+  command = "echo 'Frontend static publish ready. Deploy Node backend server.js separately on Render/Railway/Fly.io and update API redirect below.'"
+
+# Uncomment and replace with your hosted Node backend URL:
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://your-classrescue-backend.onrender.com/api/:splat"
+#   status = 200
+#   force = true

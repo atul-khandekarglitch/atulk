@@ -1,0 +1,14 @@
+{
+  "name": "classrescue",
+  "version": "1.0.0",
+  "description": "ClassRescue – AI-Powered Smart Timetable Rescheduling System (AIgnite 2026)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run_tests.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
